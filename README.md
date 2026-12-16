@@ -12,7 +12,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Security](https://img.shields.io/badge/Security-Policy-blue)](SECURITY.md)
 [![Tests](https://img.shields.io/badge/tests-45%20passing-brightgreen)](#tests)
-[![Coverage](https://img.shields.io/badge/coverage-55%25-yellowgreen)](#tests)
+[![Coverage](https://img.shields.io/badge/coverage-51%25-yellowgreen)](#tests)
 [![PyPI](https://img.shields.io/badge/pypi-solar--tokens-blue?logo=pypi&logoColor=white)](https://pypi.org/project/solar-tokens/)
 [![OpenAI Compatible](https://img.shields.io/badge/API-OpenAI%20compatible-412991?logo=openai&logoColor=white)](#gateway)
 [![Deps](https://img.shields.io/badge/core%20deps-zero-orange)](#architecture)
