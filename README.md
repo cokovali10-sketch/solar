@@ -8,8 +8,11 @@
 **Spend fewer tokens. Keep the answers right.**
 
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![CI](https://github.com/cokovali10-sketch/solar/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/cokovali10-sketch/solar/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Security](https://img.shields.io/badge/Security-Policy-blue)](SECURITY.md)
 [![Tests](https://img.shields.io/badge/tests-45%20passing-brightgreen)](#tests)
+[![Coverage](https://img.shields.io/badge/coverage-55%25-yellowgreen)](#tests)
 [![PyPI](https://img.shields.io/badge/pypi-solar--tokens-blue?logo=pypi&logoColor=white)](https://pypi.org/project/solar-tokens/)
 [![OpenAI Compatible](https://img.shields.io/badge/API-OpenAI%20compatible-412991?logo=openai&logoColor=white)](#gateway)
 [![Deps](https://img.shields.io/badge/core%20deps-zero-orange)](#architecture)
